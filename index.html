@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="flex items-center justify-around h-[64px]">
+            <div >
+                <span><i class="fa-solid fa-bars text-3xl text-gray-600"></i></span>
+                <span><i class="fa-solid fa-floppy-disk text-4xl text-[#FBBC04] "></i></span>
+                <span class="text-[#5F6368] text-3xl">Keep</span>
+            </div>
+            <div class="bg-[#F1F3F4] h-[50px] w-[600px] flex item-center rounded ">
+                <span class=" pt-4 px-4"><i class="fa-solid fa-magnifying-glass text-[#5F6368]"></i></span>
+                <input type="text " placeholder="Search" class="flex-1 outline-none border-none ">
+
+            </div>
+            <div class="flex items-center space-x-6">
+                <span class="text-2xl text-[#5F6368]"><i class="fa-solid fa-rotate-right"></i></span>
+                <span class="text-2xl text-[#5F6368]"><img src="img1.PNG" class="w-10 h-10 bg-cover">   </span>
+                <span class="text-2xl text-[#5F6368]"><img src="img2.PNG" class="w-10 h-10 bg-cover"></span>
+                <span class="text-2xl text-[#5F6368]"><img src="img3.PNG" class="w-10 h-10 bg-cover"></span>
+            </div>
+        </div>
+    </nav>
+    <hr/>
+
+    <div class="flex ">
+        <div class="w-56 ">
+            <ul class="space-y-2">
+                <li class="p-2 flex items-center gap-2 cursor-pointer hover:bg-yellow-200 rounded-lg"><span><i class="fa-regular fa-lightbulb"></i></span>Notes</li>
+                <li class="p-2 flex items-center gap-2 cursor-pointer hover:bg-yellow-200 rounded-lg"><span><i class="fa-regular fa-bell"></i></span>Remainder</li>
+                <li class="p-2 flex items-center gap-2 cursor-pointer hover:bg-yellow-200 rounded-lg"><span><i class="fa-solid fa-pen"></i></span>Edit labels</li>
+                <li class="p-2 flex items-center gap-2 cursor-pointer hover:bg-yellow-200 rounded-lg"><span><i class="fa-solid fa-folder-plus"></i>  Archieve</span></li>
+                <li class="p-2 flex items-center gap-2 cursor-pointer hover:bg-yellow-200 rounded-lg"><span><i class="fa-solid fa-trash-can"></i></span>Delete</li>
+            </ul>
+           
+        </div>
+  <div class="flex flex-col ">
+<div class="border-gray-400 border-1 w-100 h-25 mt-6 p-3 ml-25" >
+    <input
+      id="inputtask"
+     type="text"
+      placeholder="Title"
+       />
+     <div >
+    <textarea
+      id="titleInput"
+      class="field content"
+      rows="1"
+      placeholder="Take a note…"
+     ></textarea>
+      <div > <button id="addBtn" onclick="addtask()" type="button" class=" ">Close</button></div>
+</div>
+   
+  </div>
+
+
+
+
+
+             <div class="border-gray-400 border-1 w-40 h-40 mt-6 ">
+                
+                <ul id="todolist"></ul>
+             </div>
+             </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
